@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#8b35d1">
+  <title>LOLLIPOP — Meet someone new</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">🍭 LOLLIPOP</a>
+    <span class="free">FREE RANDOM CHAT</span>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <div class="eyebrow">A little hello can go a long way</div>
+      <h1>Meet someone <span>new.</span></h1>
+      <p>Random video and text chat. No paid membership.</p>
+    </section>
+
+    <section class="notice" id="notice" role="status">Welcome! Confirm you are 18 or older to continue. Be respectful and never share personal information.</section>
+
+    <section class="videos">
+      <div class="video-card">
+        <video id="remoteVideo" autoplay playsinline></video>
+        <div class="video-label">Your chat partner</div>
+        <div class="video-placeholder" id="remotePlaceholder">Waiting for a new friend…</div>
+      </div>
+      <div class="video-card self-card">
+        <video id="localVideo" autoplay muted playsinline></video>
+        <div class="video-label">You</div>
+        <div class="video-placeholder" id="localPlaceholder">Your camera preview</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button class="primary" id="startBtn">I'm 18+ · Start chatting</button>
+      <button id="nextBtn" disabled>⏭ Next</button>
+      <button id="cameraBtn" disabled>Camera off</button>
+      <button id="micBtn" disabled>Mic off</button>
+      <button class="danger" id="reportBtn" disabled>Report</button>
+    </section>
+
+    <section class="chat">
+      <div class="chat-head">💬 Text chat</div>
+      <div id="messages" class="messages"><p class="muted">Messages appear here when you connect.</p></div>
+      <form id="chatForm">
+        <input id="messageInput" maxlength="500" placeholder="Type a message…" autocomplete="off" disabled>
+        <button type="submit" id="sendBtn" disabled>Send</button>
+      </form>
+    </section>
+    <p class="smallprint">LOLLIPOP is a prototype. Do not use it to share private details. Report/block tools are basic and do not replace active moderation. If you feel unsafe, leave the chat.</p>
+  </main>
+  <footer>🍭 LOLLIPOP · Random conversations, freely.</footer>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
