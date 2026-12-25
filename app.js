@@ -18,7 +18,6 @@ function closePeer(){
 function setChatEnabled(v){$("messageInput").disabled=!v;$("sendBtn").disabled=!v}
 function sendSignal(type,data){socket.emit("signal",{type,data})}
 async function makePeer(initiator){
-  closePeer();
   pc=new RTCPeerConnection(config);
   if(localStream)localStream.getTracks().forEach(t=>pc.addTrack(t,localStream));
   pc.ontrack=e=>{remoteVideo.srcObject=e.streams[0];$("remotePlaceholder").style.display="none"};
