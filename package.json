@@ -1,7 +1,7 @@
 {
   "name": "lollipop-chat",
   "version": "1.0.0",
-  "description": "Random Video, Voice and Text Chat Website",
+  "description": "Random Video, Voice and Text Chat",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -10,8 +10,7 @@
   "dependencies": {
     "express": "^4.21.2",
     "socket.io": "^4.8.1",
-    "cors": "^2.8.5",
-    "uuid": "^11.0.5"
+    "cors": "^2.8.5"
   },
   "devDependencies": {
     "nodemon": "^3.1.9"
